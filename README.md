@@ -42,4 +42,4 @@ Growing my product discovery and analytics skills, learning from users, and maki
 ## Connect
 
 I'm open to **Associate Product Manager (APM)** and AI product opportunities.  
-[LinkedIn](https://www.linkedin.com/in/om-jha-061808201) · [Portfolio](https://om-jha-portfolio.vercel.app/)
+[LinkedIn](https://www.linkedin.com/in/om-jha-061808201) · [Portfolio](https://om-jha-portfolio.vercel.app/) · [Storybound Studios](https://bezee-storybound-studio.vercel.app/)
